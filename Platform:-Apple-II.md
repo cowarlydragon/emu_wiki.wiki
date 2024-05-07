@@ -10,7 +10,7 @@ Running software:
 - Asterisk prompt: ... I forget what this is, usually it happens in the middle of an error in a binary program
 
 Transferring / extracting files to/from disk images:
-- [AppleCommander](transferring / extracting files to/from disk images) I have not tried this, but it is Java so it should be cross-platform
+- [AppleCommander](https://applecommander.github.io/) I have not tried this, but it is Java so it should be cross-platform
 
 Blank NIB and System Disks
 - [Asimov](https://mirrors.apple2.org.za/ftp.apple.asimov.net/images/masters/)
