@@ -16,9 +16,18 @@ Blank NIB and System Disks
 - [Asimov](https://mirrors.apple2.org.za/ftp.apple.asimov.net/images/masters/)
 
 File formats: 
-  5.25" floppy formats: .dsk .do .woz .nib 
-  3.5" floppy formats: ?2mg? ?po?
-  hard drive formats: hdv, po, chm
+- 5.25" floppy formats: .dsk .do .woz .nib 
+  - dsk and do: 140KB DOS-ordered images
+  - po: 140KB ProDOS-ordered images
+  - nib: 140KB Nibble (DOS ordered) images
+  - woz: is supposed to address various copy protection schemes [WOZ Disk Images](https://applesaucefdc.com/woz/)
+- 3.5" floppy formats: 
+  - 2mg and 2img: 800KB ProDOS ordered 3
+- hard drive formats: hdv, po, chm
+  - hdv: 32MB ApplePC Hard Disk image
+  - chm: a widely used compressed hard drive and disk image format, particularly by MAME
+- Cassette formats:
+  - wav: MAME can allegedly use this. A cassette is an audio format so the "data" is an audio stream.
 
 Disk swapping is a particular annoyance, there's lots of dual-sided and multidisk games on AppleII.
 
