@@ -2,9 +2,9 @@ Of all the open source projects, Linux is the greatest collective undertaking by
 
 What's the second? It might be emulation. 
 
-The world of emulation preserves computing history, and represents a sheer breadth of technical knowledge, skill, and cooperation that rivals the best linux kernels. People dumping hardware chips, figuring out board layouts and chipsets, decoding obscure assembly instruction sets, simulating difficult timing issues, reverse engineering peripheral interfaces, writing custom drivers, extreme performance optimization, dynamic recompilation. From the lowest of low level hardware, to the highest levels of pretty UI coding, emulation spans not just the entire spectrum of computers and software, but the history of it as well. 
+The world of emulation preserves computing history, and represents a breathtaking swathe of technical knowledge, skill, and cooperation that rivals the best linux kernels. People dumping hardware chips, figuring out board layouts and chipsets, decoding obscure assembly instruction sets, simulating difficult timing issues, reverse engineering peripheral interfaces, writing custom drivers, extreme performance optimization, dynamic recompilation. From the lowest of low level hardware, to the highest levels of pretty UI coding, emulation spans not just the entire spectrum of computers and software, but the history of it as well. 
 
-It is so cool. And underlying it all is lunacy and unrelenting passion.
+It is so cool. And underlying it all is lunacy and unrelenting passion. For those with any IT background, you will routinely wonder how these people did this, and in their SPARE TIME. 
 
 All I do is get it working on my humble home linux box, currently a Mint distro. Mostly around games, although I don't actually play them that often. The strange thrill is just getting them working, for some future theoretical actual playing. Yeah, maybe that doesn't make sense. 
 
