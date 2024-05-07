@@ -31,7 +31,7 @@ The one downside is that for emulator devs, it kind of steals their thunder, and
 
 To run a game/rom/image via retroarch from the CLI, I typically do:
 
-`<command_to_start_retroarch> -L <path_to_core_so_file> <rom/image/dump>`
+`<command_to_start_retroarch> -L <path_to_core_so_file> <rom/image/dump file path>`
 
 For things like MAME (and probably for other cores with suboptions):
 
@@ -52,7 +52,9 @@ Retroarch on linux has its cores in .so (shared object) files. On my ubu-flavore
 
 In Windows, core files are .dll files (dynamic linked library). You can invoke them in a similar way to .so files in windows BAT/CMD files with the -L option.
 
+rom/image/dump file path
 
+... the full path to the thing or things you want the retroarch emulator core to ... emulate. Multi-file emulations (multiple disc games for example) are usually specified with an m3u file. You can provide an absolute path to the m3u file, and then have relative paths to the disks/discs/roms inside the m3u file
 
 
 
