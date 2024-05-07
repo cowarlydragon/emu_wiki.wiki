@@ -58,5 +58,9 @@ rom/image/dump file path
 
 ... the full path to the thing or things you want the retroarch emulator core to ... emulate. Multi-file emulations (multiple disc games for example) are usually specified with an m3u file. You can provide an absolute path to the m3u file, and then have relative paths to the disks/discs/roms inside the m3u file
 
+Note that for "containerized" retroarch (and other emulators) often have hardcoded limited sets of directories that they can "see" rom/disk files. This is because of the security model of containerization schemes which have a lot of "enterprise" use cases. This can show up as mystifying "WHY ISN'T THIS EMULATOR WORKING" because there often is no good error message cranked out, just the emulator protesting it can't find the file that you CLEARLY have specified properly. 
+
+For flatpak, I use the Flatseal app to "break" or expand the directories the flatpak has rights to. 
+
 
 
