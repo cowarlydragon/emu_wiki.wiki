@@ -1,4 +1,4 @@
-Retroarch is a godsend for Linux emulation. Linux always being the afterthought for emulator developers who much preferred windows, Retroarch revolutionized Linux emulation by abstracting and repackaging existing Windows emulators as "cores" using a standard API called "libretro", and a standard UI for the cores.
+Retroarch is a godsend for Linux emulation. Linux always being the afterthought for emulator developers who much preferred windows, Retroarch revolutionized Linux emulation by abstracting and repackaging existing Windows emulators as "cores" using a standard API called "libretro", and a standard UI for the cores. Likewise for OSX, Android, iOS, and other operating systems. Retroarch provides a fairly quick path for moving a huge bulk of emulation compatibility to newer or emerging Operating Systems, and it is one of the priorities of the Retroarch dev team to spread compatibility as widely as possible. 
 
 One of the reasons having lots of emulators for a platform was good is that not all features were implemented by every emulator. Here's a not-comprehensive list of features that the libretro api provides:
 
@@ -28,6 +28,8 @@ On top of that, Retroarch provides a general facilities for other emulation feat
 - a core updater for new versions
 
 The one downside is that for emulator devs, it kind of steals their thunder, and reduces them to "core developers". Also, each core effectively hard forks the emulator from the original, so that separate maintainers and bug-fixing efforts are needed. Retroarch cores are usually a step behind their progenitor projects in accuracy and certain key feature supports, so it is generally a good idea to also try to get the original emulator's cutting edge version working. 
+
+Nevertheless, libretro forks have brought stunning degrees of accuracy and compatibility to Linux. I particularly think of Saturn, PCE, Amiga, 3DO, and others that emulator devs particularly neglected on Linux. 
 
 To run a game/rom/image via retroarch from the CLI, I typically do:
 
