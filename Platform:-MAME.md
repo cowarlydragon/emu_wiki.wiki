@@ -1,5 +1,7 @@
 MAME. The Multiple Arcade Machine Emulation project. One of the grandaddies and OGs of emulation. 
 
+Because of the sheer number of systems and machines MAME does and plans on supporting, this gets its own "platform" page. 
+
 MAME for the first 10 years or so was mostly concerned with getting coin-op arcade machines emulated. But around 2010 the MESS (Multi-Emulation Super System) project started up with the idea of MAME-style interfaces and drivers for consoles and computers. This progressed fairly rapidly, and after about five or so years the MAME and MESS people decided to merge the projects. 
 
 The downside of this is that MESS/MAME emulation of non-arcade systems, while rapidly developing in scope and accuracy, can be pretty hard to track down for HOW you actually get it setup. For something like the AppleII for example, the superdevs of MAME/MESS have implemented a wide array of models, peripherals, devices, and expansion cards. But specifying everything you need for a system can be an INI / CLI option smorgasborg. 
