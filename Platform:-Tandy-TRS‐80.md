@@ -1,7 +1,7 @@
 This computer is format hell. CMD. BAS. DMK. 
 
 ----
-Single file .BAS media I have gotten working with trs80gp:
+Single file .BAS "media" (probably just a BASIC program text file) I have gotten working with trs80gp:
 
 `<path_to_trs80gp_emulator> <path-to-BAS-file>`
 
