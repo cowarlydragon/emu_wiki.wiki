@@ -3,8 +3,8 @@ Apple II
 Running software:
 - most software/games should autoboot / bootloader
 - CATALOG or CAT command lists disk contents
-- BRUN <filename> will run compiled programs from the > prompt
-- RUN <filename> will run a BASIC program from the > prompt
+- BRUN <name_of_program> will run compiled programs from the > prompt
+- RUN <name_of_program> will run a BASIC program from the > prompt
 - * prompt: ... I forget
 
 TODO: transferring / extracting files to/from disk images
