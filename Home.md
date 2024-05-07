@@ -6,7 +6,7 @@ The world of emulation preserves computing history, and represents a breathtakin
 
 It is so cool. And underlying it all is lunacy and unrelenting passion. For those with any IT background, you will routinely wonder how these people did this, and in their SPARE TIME. 
 
-All I do is get it working on my humble home linux box, currently a Mint distro. Mostly around games, although I don't actually play them that often. The strange thrill is just getting them working, for some future theoretical actual playing. Yeah, maybe that doesn't make sense. 
+All I have been able to do is get emulation software on my humble home linux box, currently a Mint distro. Mostly around games, although I don't actually play them that often. The strange thrill is just getting them working, for some future theoretical actual playing. Yeah, maybe that doesn't make sense. 
 
 Anyway, just getting this wide pageant of emulators, tools, file formats, and the like is its own dark art often. This wiki will hopefully encapsulate some helpful tips to getting things working. So much of this currently piggybacks on various "megaprojects" that have arisen in the last decade or so: eXoDOS, Retroarch, C64 Dreams, TotalReplay, TOSEC, MAME/MESS, Redump, GoodROMS, in addition to all the emulator authors, and probably a couple dozen more. There are websites LemonAmiga, Lemon64, AtariAge, Asimov, VGM, Mobygames, GameFAQs, HOTU, CRPGAddict, GoG, and dozens more that organize, document, and advertise software from years past.
 
