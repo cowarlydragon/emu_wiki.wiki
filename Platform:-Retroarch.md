@@ -28,3 +28,12 @@ On top of that, Retroarch provides a general facilities for other emulation feat
 - a core updater for new versions
 
 The one downside is that for emulator devs, it kind of steals their thunder, and reduces them to "core developers". Also, each core effectively hard forks the emulator from the original, so that separate maintainers and bug-fixing efforts are needed. Retroarch cores are usually a step behind their progenitor projects in accuracy and certain key feature supports, so it is generally a good idea to also try to get the original emulator's cutting edge version working. 
+
+To run a game/rom/image via retroarch from the CLI, I typically do:
+`<command_to_start_retroarch> -L <path_to_core_so_file> <rom/image/dump>`
+
+For things like MAME (and probably for other cores with suboptions):
+`<command_to_start_retroarch> -L <path_to_core_so_file> '<mame_driver_name> <mame_driver_options>'`
+
+On my linux distro, retroarch is installed as a flatpak. I then used a flatpak permissions editor (flatseal) to enable that flatpak to see files in locations other than my home directory (the default security model) since my files are on a RAID mount. 
+
