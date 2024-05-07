@@ -1,4 +1,4 @@
-Apple II
+[Apple II](https://en.wikipedia.org/wiki/Apple_II)
 
 Running software:
 - most software/games should autoboot / bootloader
