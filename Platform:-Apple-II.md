@@ -31,8 +31,6 @@ File formats:
 
 Disk swapping is a particular annoyance, there's lots of dual-sided and multidisk games on AppleII.
 
-
-
 Emulator: LinApple aka LinAppleII
 - supported formats: nib, dsk, (others not yet tested)
 - Installed from: I had to build this...
@@ -83,5 +81,10 @@ Emulator: MAME-retroarch
 
 There currently is NOT a retroarch core for the AppleII or GS. 
 
-Emulators "TODO": special forks of linapple, IIGS emulators like Kegs, WinAppleII via WINE, more
+Emulators "TODO": 
+- special forks of linapple
+- IIGS emulators like Kegs 
+- EPPLE ][
+- microm8
+- WinAppleII via WINE, more
 
