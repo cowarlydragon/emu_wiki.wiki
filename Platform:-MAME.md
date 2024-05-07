@@ -14,7 +14,7 @@ If you use a 'software list' (which I haven't tried yet: caveat emptor) referenc
 
 If you use the retroarch core, generally you need to put all the driver, machine options, and the reference to the software inside quotes so those arguments aren't considered retroarch cli arguments:
 
-`<retroarch_command> <retroarch_options> -L <path_to_retroarch_mame_core> '<driver> <driver/machine options> <path_to_disk_image>'`
+`<retroarch_command>  -L <path_to_retroarch_mame_core> '<driver> <driver/machine options> <path_to_disk_image>'`
 
 
 MAME roms are their own beast. Especially with MESS-derived machines, it is not simply a manner of finding say the zip file of "apple2" driver. That driver often has a large set of other MAME roms that it depends on, along with other MAME roms those need, and on and on. In addition, there are many versions of these roms that are often redumped and repackaged, and the roms don't often have version info. There are file hashes that can be used against "DAT" databases and yada yada yada.
