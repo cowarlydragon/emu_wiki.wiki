@@ -12,10 +12,8 @@ Running software:
 Transferring / extracting files to/from disk images:
 - [AppleCommander](transferring / extracting files to/from disk images) I have not tried this, but it is Java so it should be cross-platform
 
-TODO: view/edit files
-TODO: where to get a blank disk
-TODO: where to get system disks
-
+Blank NIB and System Disks
+- [Asimov](https://mirrors.apple2.org.za/ftp.apple.asimov.net/images/masters/)
 
 File formats: 
   5.25" floppy formats: .dsk .do .woz .nib 
