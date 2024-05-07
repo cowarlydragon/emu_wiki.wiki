@@ -8,10 +8,10 @@ File formats:
 Emulators working: 
 
 linappleii - 
-   Installed from: I had to build this, I followed the INSTALL.md instructions and it worked
-   BIOS: not needed I think
-   CLI examples:
-     dsk file:   <path_to_linapple_binary> --autoboot --d1 <path_to_dsk_file>
+- Installed from: I had to build this, I followed the INSTALL.md instructions and it worked
+- BIOS: not needed I think
+- CLI examples:
+  - dsk file:   <path_to_linapple_binary> --autoboot --d1 <path_to_dsk_file>
 
 MAME-standalone
    Installed from: as part of MAME flatpak install and setup, see MAME platform notes
