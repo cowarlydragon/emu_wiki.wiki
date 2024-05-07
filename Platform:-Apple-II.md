@@ -1,13 +1,18 @@
 [Apple II](https://en.wikipedia.org/wiki/Apple_II)
 
+Note that keyboard layouts don't match modern 101-key keyboards so games like Bolo that need a specific layout for keys need remapping. The Apple2 has a different layout than the IIe and IIc and II+
+
 Running software:
-- most software/games should autoboot / bootloader
+- most software/games should autoboot / bootloader if it is "placed in the disk drive" and the emulator boots. 
 - CATALOG or CAT command lists disk contents
 - BRUN <name_of_program> will run compiled programs from the > prompt
 - RUN <name_of_program> will run a BASIC program from the > prompt
-- * prompt: ... I forget
+- Asterisk prompt: ... I forget what this is, usually it happens in the middle of an error in a binary program
 
-TODO: transferring / extracting files to/from disk images
+Transferring / extracting files to/from disk images:
+- [AppleCommander](transferring / extracting files to/from disk images) I have not tried this, but it is Java so it should be cross-platform
+
+TODO: view/edit files
 TODO: where to get a blank disk
 TODO: where to get system disks
 
@@ -19,16 +24,18 @@ File formats:
 
 Disk swapping is a particular annoyance, there's lots of dual-sided and multidisk games on AppleII.
 
-Emulators working: 
 
-linappleii - 
+
+Emulator: LinApple aka LinAppleII
 - supported formats: nib, dsk, (others not yet tested)
-- Installed from: I had to build this, I followed the INSTALL.md instructions and it worked
+- Installed from: I had to build this...
+  - git clone https://github.com/linappleii/linapple.git 
+  - I followed the INSTALL.md instructions and it worked
 - BIOS: not needed I think
 - CLI examples:
   - dsk file:   <path_to_linapple_binary> --autoboot --d1 <path_to_dsk_file>
 
-MAME-standalone
+Emulator: MAME-standalone
 - supported formats: 
   - 5.25 floppies: dsk, do, woz, nib (not tested)
   - 3.5 floppies: not sure, maybe 2mg / po?
@@ -47,9 +54,9 @@ MAME-standalone
   - disk swap UI can be a bit messed up sometimes, but often it is better than retroarch-mame
   - note that zips act as "virtual directories"
 
-MAME-retroarch
+Emulator: MAME-retroarch
 - supported formats: 
-  - 5.25 floppies: dsk, do, woz, nib (not tested)
+  - 5.25 floppies: dsk, do, woz, nib
   - 3.5 floppies: not sure, maybe 2mg / po?
   - Hard Drive: chm (not tested), hdv, po
   - run this for current info: 
