@@ -79,7 +79,7 @@ Emulator: MAME-retroarch
   - disk swap UI can be a bit messed up sometimes
   - note that zips act as "virtual directories"
 
-There currently is NOT a retroarch core for the AppleII or GS. 
+There currently is NOT a retroarch core specifically for the AppleII or GS, just the overall umbrella of the MAME core. 
 
 Emulators "TODO": 
 - special forks of linapple
