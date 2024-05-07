@@ -6,8 +6,8 @@ Generally, you home the directory listing of the game has a !BOOT file, so then 
 
 `*EXEC !BOOT`
 
-Yeah, that crazy. Now keep in mind that the MAME keyboard mapping is SHIFT+" to make an asterisk. 
+Yeah, that crazy. Now keep in mind that the MAME keyboard mapping is SHIFT+" to make an asterisk character. 
 
-If it appears to be a binary file, this has worked (keep in mind SHIFT+2 produces a " character):
+If it appears to be a binary file, this has worked (keep in mind SHIFT+2 produces a doublequote character):
 
 `CHAIN "<program_name>"`
