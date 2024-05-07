@@ -4,6 +4,19 @@ MAME for the first 10 years or so was mostly concerned with getting coin-op arca
 
 The downside of this is that MESS/MAME emulation of non-arcade systems, while rapidly developing in scope and accuracy, can be pretty hard to track down for HOW you actually get it setup. For something like the AppleII for example, the superdevs of MAME/MESS have implemented a wide array of models, peripherals, devices, and expansion cards. But specifying everything you need for a system can be an INI / CLI option smorgasborg. 
 
+Generally, standalone mame MESS-ish drivers work like this for disk image software:
+
+`<path_to_MAME> <driver> <driver/machine options> -flop1 <path_to_disk_image>`
+
+If you use a 'software list' (which I haven't tried yet: caveat emptor) reference, you don't usually have to specify the drive:
+
+`<path_to_MAME> <driver> <driver/machine options> <path_to_disk_image>`
+
+If you use the retroarch core, generally you need to put all the driver, machine options, and the reference to the software inside quotes so those arguments aren't considered retroarch cli arguments:
+
+`<retroarch_command> <retroarch_options> -L <path_to_retroarch_mame_core> '<driver> <driver/machine options> <path_to_disk_image>'`
+
+
 MAME roms are their own beast. Especially with MESS-derived machines, it is not simply a manner of finding say the zip file of "apple2" driver. That driver often has a large set of other MAME roms that it depends on, along with other MAME roms those need, and on and on. In addition, there are many versions of these roms that are often redumped and repackaged, and the roms don't often have version info. There are file hashes that can be used against "DAT" databases and yada yada yada.
 
 A note on file names: MAME has a slavish devotion to an 8-character limit to its "driver" names and software list files (see below). This can make it a bit obtuse on what the hell is the name of the driver you need, or what the best is. For a good example, MAME emulates a TRS-80 with driver name trs80, but what you REALLY want to run is the Color Computer 3, which is "coco3".  And the software list names make this even harder.
