@@ -10,4 +10,4 @@ Yeah, that crazy. Now keep in mind that the MAME keyboard mapping is SHIFT+" to 
 
 If it appears to be a binary file, this has worked (keep in mind SHIFT+2 produces a " character):
 
-`CHAIN "SWAG"`
+`CHAIN "<program_name>"`
