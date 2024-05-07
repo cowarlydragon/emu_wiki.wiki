@@ -44,4 +44,15 @@ command_to_start_retroarch
   - `retroarch`
 - most emulators and retroarch are moving to flatpak, which has a more complicated namespacey name, which may change. This specific namespacing should enable you to install several versions at once. Not as big a deal with retroarch, but can be quite a big deal with dedicated emulators, which sometimes break compatibility for specific software in newer releases. Most recently I had to do this with a Dosbox fork to get Windows95 emulation working.
   - `flatpak run org.libretro.RetroArch/x86_64/stable`
+- if you are an enthusiastic lunatic that compiles from source, you can probably install it to a location of your own whim/desire
+
+path_to_core_so_file
+
+Retroarch on linux has its cores in .so (shared object) files. On my ubu-flavored non-flatpak, these are placed in `$HOME/.config/retroarch/cores`. I have both used Retroarch to download the cores using its UI "Core Downloader" (which frequently hangs while downloading/installing) or directly pulled the .so files from their build sites. 
+
+In Windows, core files are .dll files (dynamic linked library). You can invoke them in a similar way to .so files in windows BAT/CMD files with the -L option.
+
+
+
+
 
