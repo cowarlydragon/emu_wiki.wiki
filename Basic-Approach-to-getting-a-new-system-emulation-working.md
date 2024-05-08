@@ -1,5 +1,25 @@
 Part of the dark art of emulation is that a lot of the platforms aren't the most user-friendly to people who have had decent UI / desktops to work with. Obscure command lines, clunky windowing systems, all can be hard to deal with. 
 
+Here's the general process:
+
+1. Is there a retroarch core? That will be the quickest.
+
+2. Is there a working mame driver? A bit more involved, but if MAME says "good", it'll be pretty good
+
+3. Otherwise download some standalone ones. In order of ease of getting them:
+  - flatpak
+  - package in the OS's default package manager (no ppo/extra sources)
+  - straight binary download
+  - package that requires PPAs/new download repos
+  - emulating via WINE
+  - building from source
+
+4. download a common/popular game or software as a test
+
+5. try to get it running from the UI of the emulator
+
+6. try to get it running via a command line call
+
 Usually you'll have some file that represents old software you'd like to run. It will usually be a floppy disk image, rom dump, CD/DVD iso image, hard drive image, or even a cassette tape mp3/wav file. Hopefully you know what system it is for. 
 
 The first step: what emulators are there that emulate this system? And ... how well do they do it? Emulators are a lot like compilers: they are almost never feature complete. There's always some obscure peripheral, kooky piece programming, undocumented opcode, firmware differences, etc. So the "compatibility" or "accuracy" of the emulator, which is a judgement of how much of the software and hardware ecosystem an emulator ... emulates ... is an important metric. There are many many excellent emulators out there, thankfully almost all platforms have multiple emulators that are "good". 
