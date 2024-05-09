@@ -4,9 +4,9 @@ markdown:
 
 | ext            | desc                                                                                 |
 |----------------|--------------------------------------------------------------------------------------|
-| dsk            | floppy disk 5.25" 140k SD, apple2, mac, trs80, msx, DOS                              |
+| dsk            | floppy disk 5.25" 140k SD, apple2, mac, trs80, msx, DOS, cpc                         |
 | dmk            | floppy disk 5.25" 140k SD, apple2, trs80                                             |
-| do             | floppy disk 5.25" 140k SD                                                            |
+| do             | floppy disk 5.25" 140k SD, DOS ordered                                               |
 | woz            | floppy disk 5.25" 140k SD, apple2                                                    |
 | nib            | floppy disk 5.25" 140k SD Nibble format, apple2                                      |
 | d13            | seen in asimoc, especially system disks                                              |
