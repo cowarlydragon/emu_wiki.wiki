@@ -12,5 +12,7 @@ How to convert an eXoDOS game to a standalone (assuming you have the DOSBox vari
 
 - open the dosbox.conf file, and at the bottom of the conf files, remove /eXoDOS from the file paths
 
+- take note of the kind of dosbox.conf file it is: vanilla Dosbox, Dosbox-ECE, or DOSBox-Staging
+
 - Extract supporting files (manuals, code wheels, etc) from $EXODOS_ROOT/Content/GameData/eXoDOS and make sure to check the Extras folder (it's like five subfolders deep) in addition to the Manuals folder. 
 
