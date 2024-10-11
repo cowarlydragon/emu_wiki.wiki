@@ -2,4 +2,7 @@ The Atari computers are notable in emulation for generally having the best ports
 
 Emulators:
 
-For the games I tried, generally the retroarch atari800 core works pretty well, especially for arcade type games. Otherwise I use the MAME driver (a800xlp). So far one of them has worked. 
+For the games I tried, generally the retroarch atari800 core works pretty well, especially for arcade type games and games that are ROMs. DSK/floppies are very hit or miss, and multidisk games don't really work in atari800.
+
+Otherwise I use the MAME driver (a800xlp), which is a bit of a PITA depending on the cassette, disk, or cartrige media file used. 
+
