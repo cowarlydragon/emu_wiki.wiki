@@ -1,6 +1,8 @@
 The TRS-80 is a bit of a challenge to get working. This computer is format hell. CMD. BAS. DMK. QUIK files. headaches abound. I generally use MAME and the coco driver. The standalone emulator isn't much better. 
 
-The websites that attempt to catalog TRS-80 software are basically trash heaps, which befits the nickname of the TRS-80 but makes use of the software that was made for it (and there was a lot) pretty difficult. 
+The websites that attempt to catalog TRS-80 software are basically trash heaps, which befits the nickname of the TRS-80 but makes use of the software that was made for it (and there was a lot) pretty difficult. The TRS-80 is among the last options I consider to try to get something to run across ported systems, but it has some exclusive adventure games and a few notable exclusives.
+
+Much like the AppleII, the lack of a good repository for the software and its documentation is inexplicable given the popularity and importance of the platform in early home computing. 
 
 ----
 Single file .BAS "media" (probably just a BASIC program text file) I have gotten working with trs80gp:
