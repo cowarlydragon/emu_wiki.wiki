@@ -1,4 +1,6 @@
-This computer is format hell. CMD. BAS. DMK. 
+The TRS-80 is a bit of a challenge to get working. This computer is format hell. CMD. BAS. DMK. QUIK files. headaches abound. I generally use MAME and the coco driver. The standalone emulator isn't much better. 
+
+The websites that attempt to catalog TRS-80 software are basically trash heaps, which befits the nickname of the TRS-80 but makes use of the software that was made for it (and there was a lot) pretty difficult. 
 
 ----
 Single file .BAS "media" (probably just a BASIC program text file) I have gotten working with trs80gp:
@@ -20,3 +22,7 @@ For cmd files apparently MAME supports a "quik" option that exists in other TRS8
 DMK:
 
 I have not successfully gotten retroarch to recognize any of the DMK disk images I've tried. There appears to be a lot of options on the disk drive hardware with Single Density, Double Density, and QUad Density images, as well as single/double sides. trs80gp did run the Maces-and-Magic-1 DMK I tried. 
+
+----
+
+There also is the possibility of using the trs80 DOS emulator within DOSBox to run TRS-80 games, I have done this with the Zurk games. 
