@@ -8,6 +8,10 @@ Minivmac: this can run MacOS up to system6 or system7, essentially this emulator
 
 Basilisk: this can run MacOS System7 and perhaps 8? This is more for the Quadra level of macintosh and color macintosh experience with a hard drive. Basilisk under some MacOS versions can access a virtual hard disk that links to the host OS filesystem, great for getting .sit files unpacked and onto disks. 
 
+NeXT: SOMETHING is emulating a NeXT in a browser, I have not figured it out yet. OpenStep-Intel should technically be installable in a VirtualBox VM. 
+
+OSX: Intel-based OSX should be installable into a VirtualBox VM, and I believe Bochs or Qemu can also run it. 
+
 MAME: mame can run the early black and white macs and I believe a quadra level mac with "good" accuracy, but the performance is generally better in Minivmac and Basilisk. Still, it is here in case the others don't work.
 
 Sheepshaver: PowerPC macs, and System 8/9 MacOS support. I haven't actually had a reason to use sheepshaver yet. 
